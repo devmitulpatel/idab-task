@@ -2,6 +2,11 @@
 
 This guide covers deploying the Rota Management System to Vercel (frontend) and setting up the backend.
 
+## Live Deployment
+
+- **Frontend (Vercel)**: [https://idab-task.vercel.app](https://idab-task.vercel.app)
+- **GitHub Repository**: [https://github.com/devmitulpatel/idab-task](https://github.com/devmitulpatel/idab-task)
+
 ## Frontend Deployment (Vercel)
 
 ### Prerequisites
@@ -105,8 +110,8 @@ DB_DATABASE=your_database
 DB_USERNAME=your_username
 DB_PASSWORD=your_password
 
-SANCTUM_STATEFUL_DOMAINS=your-frontend-vercel-url.vercel.app
-SESSION_DOMAIN=.your-frontend-vercel-url.vercel.app
+SANCTUM_STATEFUL_DOMAINS=idab-task.vercel.app
+SESSION_DOMAIN=.idab-task.vercel.app
 ```
 
 ### CORS Configuration

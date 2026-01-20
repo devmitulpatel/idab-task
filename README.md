@@ -2,6 +2,11 @@
 
 A full-stack rota management system built with Laravel (backend API) and React (frontend). This system allows admins and managers to create, manage, and assign work shifts to employees.
 
+## Live Demo
+
+- **Frontend**: [https://idab-task.vercel.app](https://idab-task.vercel.app)
+- **GitHub Repository**: [https://github.com/devmitulpatel/idab-task](https://github.com/devmitulpatel/idab-task)
+
 ## Features
 
 ### Core Functionality
